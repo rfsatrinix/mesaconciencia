@@ -58,7 +58,7 @@ Esto se suma a lo que ya reconocía en 2016 la Academia de Nutrición y Dietéti
 
 La teoría está bien, pero lo que de verdad importa es cómo se traduce en un día de comida normal.
 
-**Desayuno:** bebida de [avena](/alimentos/cereales/con-gluten/avena) enriquecida con calcio, con copos de avena, fruta troceada y un puñado de nueces.
+**Desayuno:** [bebida de avena](/alimentos/alternativas-lacteos/bebida-avena) enriquecida con calcio, con [copos de avena](/alimentos/cereales/con-gluten/avena), fruta troceada y un puñado de nueces.
 
 **Comida:** garbanzos guisados con verdura variada y un trozo de pan integral, con pimiento crudo o una rodaja de limón para mejorar la absorción del hierro.
 

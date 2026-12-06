@@ -97,7 +97,7 @@ Para un adulto sano con necesidades de aproximadamente 0,83 g/kg/día (EFSA), un
 
 **Legumbres** (lentejas, garbanzos, alubias, habas, guisantes). Inclúyelas 3–4 veces por semana como base de platos principales.
 
-**Soja y derivados** (tofu, tempeh, edamame, bebida de soja). Es la fuente vegetal más completa y versátil. El tempeh, al ser fermentado, tiene mejor biodisponibilidad que el tofu.
+**Soja y derivados** (tofu, tempeh, edamame, [bebida de soja](/alimentos/alternativas-lacteos/bebida-soja)). Es la fuente vegetal más completa y versátil. El tempeh, al ser fermentado, tiene mejor biodisponibilidad que el tofu.
 
 **Cereales integrales** ([avena](/alimentos/cereales/con-gluten/avena), arroz integral, quinoa, espelta). Úsalos en todas las comidas; complementan el perfil de lisina de las legumbres.
 

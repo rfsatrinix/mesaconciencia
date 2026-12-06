@@ -71,7 +71,7 @@ Cuando remojas el anacardo durante cuatro a ocho horas y lo trituras, el almidó
 
 Ese mismo remojo tiene además un efecto sobre la absorción de minerales: el líquido arrastra parte de los fitatos, los compuestos que dificultan la absorción de zinc y hierro. Remojar entre cuatro y ocho horas puede reducirlos entre un 20 % y un 30 %. La crema de anacardo remojado no tiene solo mejor textura; también tiene algo más de zinc y hierro disponibles que el anacardo sin remojar.
 
-El sabor es la otra razón. La nuez tiene taninos que amargan; la avellana, un aroma que se nota en todo lo que toca; el cacahuete, un sabor que domina cualquier mezcla. El anacardo casi no sabe a nada cuando se remoja y tritura, lo que lo convierte en una base que toma el sabor de lo que lleve encima: el limón de la crema de queso vegano, la levadura nutricional del que imita al parmesano, el cacao del relleno dulce.
+El sabor es la otra razón. La nuez tiene taninos que amargan; la avellana, un aroma que se nota en todo lo que toca; el cacahuete, un sabor que domina cualquier mezcla. El anacardo casi no sabe a nada cuando se remoja y tritura, lo que lo convierte en una base que toma el sabor de lo que lleve encima: el limón de la crema de [queso vegano](/alimentos/alternativas-lacteos/queso-vegano), la levadura nutricional del que imita al parmesano, el cacao del relleno dulce.
 
 > Los demás frutos secos hacen crema. El anacardo hace nata.
 

@@ -16,9 +16,9 @@ Lo que de verdad cambia entre esos tres triángulos del bar no es solo la grasa.
 
 ## ¿Qué son los quesos de vaca, cabra, oveja y búfala?
 
-El queso es, en su forma más simple, leche convertida en un sólido mediante la coagulación y la eliminación de buena parte de su agua. En España se hace sobre todo con leche de vaca, aunque también de oveja, cabra y búfala —las mismas cuatro especies que ya viste en la sección de [Leches](/alimentos/lacteos/leches)—, con la misma lógica de fondo: una grasa y una [proteína](/nutricion/macronutrientes/proteinas) de partida ligeramente distintas según el animal, que el proceso de hacer queso acaba amplificando en vez de disimular.
+El queso es, en su forma más simple, leche convertida en un sólido mediante la coagulación y la eliminación de buena parte de su agua. En España se hace sobre todo con [leche de vaca](/alimentos/lacteos/leches/vaca), aunque también de oveja, cabra y búfala —las mismas cuatro especies que ya viste en la sección de [Leches](/alimentos/lacteos/leches)—, con la misma lógica de fondo: una grasa y una [proteína](/nutricion/macronutrientes/proteinas) de partida ligeramente distintas según el animal, que el proceso de hacer queso acaba amplificando en vez de disimular.
 
-Esta sección cubre los quesos de esas cuatro especies —cada uno con su propio artículo— más los [quesos mezclados](/alimentos/lacteos/quesos/queso-mezclados), que combinan dos o más leches en la misma pieza. No cubre el llamado «queso vegano», que no lleva ni una gota de leche de ningún animal y tiene su propia explicación un poco más abajo.
+Esta sección cubre los quesos de esas cuatro especies —cada uno con su propio artículo— más los [quesos mezclados](/alimentos/lacteos/quesos/queso-mezclados), que combinan dos o más leches en la misma pieza. No cubre el llamado «[queso vegano](/alimentos/alternativas-lacteos/queso-vegano)», que no lleva ni una gota de leche de ningún animal y tiene su propia explicación un poco más abajo.
 
 ## El cuajo convierte la leche en otra cosa
 
@@ -56,7 +56,7 @@ Creo que la sal es el dato que menos se cuenta del queso. Todo el discurso sobre
 
 ## ¿Por qué no existe un «queso vegano» de verdad?
 
-Un producto hecho con [soja](/alimentos/legumbres/soja), anacardos o [coco](/alimentos/frutos-secos/coco) y sin una sola gota de leche no puede llamarse legalmente «queso» en la Unión Europea, por mucho que lleve la palabra «vegano» al lado. Lo estableció una sentencia del Tribunal de Justicia de la Unión Europea de 2017: términos como «leche», «queso» o «yogur» están reservados por ley a productos que vienen de un animal, y añadir una coletilla que aclare el origen vegetal no cambia esa prohibición. Es la misma norma que ya se aplicó a la «leche» de soja o de avena, como se explica en la sección de Leches, y volverá a salir cuando se hable de los sustitutos vegetales de los lácteos.
+Un producto hecho con [soja](/alimentos/legumbres/soja), anacardos o [coco](/alimentos/frutos-secos/coco) y sin una sola gota de leche no puede llamarse legalmente «queso» en la Unión Europea, por mucho que lleve la palabra «vegano» al lado. Lo estableció una sentencia del Tribunal de Justicia de la Unión Europea de 2017: términos como «leche», «queso» o «[yogur](/alimentos/lacteos/yogurt)» están reservados por ley a productos que vienen de un animal, y añadir una coletilla que aclare el origen vegetal no cambia esa prohibición. Es la misma norma que ya se aplicó a la «leche» de soja o de avena, como se explica en la sección de Leches, y que tienes desarrollada a fondo en [Alternativas a los lácteos](/alimentos/alternativas-lacteos).
 
 La próxima vez que pidas esa tabla de tres quesos en el bar, ya sabes qué separa de verdad al blando del correoso y al correoso del que huele fuerte. No es el animal del que viene la leche. Es cuánto tiempo —y cuánta sal— ha pasado desde que esa leche dejó de ser líquida.
 

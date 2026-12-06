@@ -63,9 +63,9 @@ La adolescencia y la posmenopausia son los dos momentos de mayor demanda. En la 
 | Queso manchego curado | 756 mg |
 | [Sardinas en conserva](/alimentos/pescados/azules/sardinas) (con espinas) | 382 mg |
 | [Almendras](/alimentos/frutos-secos/almendra) | 269 mg |
-| Bebida de [soja](/alimentos/legumbres/soja) enriquecida | 120 mg |
+| [Bebida de soja](/alimentos/alternativas-lacteos/bebida-soja) enriquecida | 120 mg |
 | Leche entera | 119 mg |
-| Yogur natural | 110 mg |
+| [Yogur](/alimentos/lacteos/yogurt) natural | 110 mg |
 | Tofu (precipitado con calcio) | 105–200 mg |
 | [Espinacas](/alimentos/verduras-hortalizas/hojas/espinacas) cocidas | 99 mg |
 | [Brócoli](/alimentos/verduras-hortalizas/flores/brocoli) cocido | 44 mg |

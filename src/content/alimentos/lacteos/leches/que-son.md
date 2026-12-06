@@ -16,7 +16,7 @@ La lactosa apenas cambia entre las tres.
 
 ## ¿Qué son las leches de vaca, cabra y oveja?
 
-Esta sección cubre las tres leches animales que se beben de forma habitual en España, cada una con su propio artículo. No hablamos aquí de las bebidas de avena, soja o almendra que mucha gente también llama «leche»: son una categoría de alimento completamente distinta, con una composición que no se parece en nada a esta.
+Esta sección cubre las tres leches animales que se beben de forma habitual en España, cada una con su propio artículo. No hablamos aquí de las bebidas de avena, soja o almendra que mucha gente también llama «leche»: tienen su propia sección en [Alternativas a los lácteos](/alimentos/alternativas-lacteos), una categoría de alimento completamente distinta, con una composición que no se parece en nada a esta.
 
 Una sentencia del Tribunal de Justicia de la Unión Europea de 2017 estableció que términos como «leche» están reservados por ley a productos de origen animal, y que añadir una coletilla que aclare el origen vegetal —«de soja», «de avena»— no cambia esa prohibición.
 
